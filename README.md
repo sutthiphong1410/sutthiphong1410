@@ -11,10 +11,11 @@ I'm currently looking for a **Junior / Entry-level Developer** position.
 -  Currently learning **Docker** and **AWS**
 -  Quick learner and happy to receive feedback
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,mysql,git,figma" alt="skills" />
+<img src="https://skillicons.dev/icons?i=js,ts,python,php,react,next,nodejs,express,mysql,git,figma" alt="skills" />
 
+## Top Repositories
 
-## 📫 Contact
+## Contact
 
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
 [![Resume](https://img.shields.io/badge/Resume-333333?style=for-the-badge&logo=readdotcv&logoColor=white)](https://example.com/resume.pdf)
