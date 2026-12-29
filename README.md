@@ -1,24 +1,34 @@
-## Hi there 👋
-<div align="center">
+# Hi, I'm Somchai 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&center=true&vCenter=true&width=500&lines=Hi+there+I'm+Sutthiphong;FrontEnd+Developer;Always+learning+new+things" alt="typing" />
+### 🎓 Computer Science Graduate | Junior Full-Stack Developer
 
-</div>
+![Open to Work](https://img.shields.io/badge/Open%20to%20Work-2ea44f?style=for-the-badge)
 
-### 🚀 About Me
-- 🔭 กำลังทำ: **ชื่อโปรเจกต์**
-- 🌱 กำลังเรียน: **TypeScript, Docker**
-- 📫 ติดต่อ: your@email.com
+I'm a recent graduate who enjoys building web applications that solve real problems.
+I'm currently looking for a **Junior / Entry-level Developer** position.
 
-### 🛠️ Tech Stack
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,python,docker,git,figma&perline=9" alt="skills" />
+- 📍 Based in Thailand (open to remote, hybrid, or relocation)
+- 🌱 Currently learning **Docker** and **AWS**
+- 🤝 Quick learner and happy to receive feedback
 
-### 📊 GitHub Stats
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="languages" />
-</div>
+## 🛠️ Tech Stack
 
-### 🔗 Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/USERNAME)
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,mysql,git,figma" alt="skills" />
+
+## 🚀 Featured Projects
+
+| Project | What it does | Tech | Links |
+|---|---|---|---|
+| **Shop Online** | E-commerce site with cart and admin panel | React, Node.js, MySQL | [Code](https://github.com/USERNAME/REPO) · [Demo](https://example.com) |
+| **Task Manager** | To-do app with user login | TypeScript, Express | [Code](https://github.com/USERNAME/REPO) · [Demo](https://example.com) |
+| **Senior Project** | Short description of the problem it solves | Python | [Code](https://github.com/USERNAME/REPO) |
+
+## 📚 Education & Experience
+
+- **B.Sc. Computer Science**, Your University (2022 – 2026)
+- **Developer Intern**, Company Name (3 months): built 2 features for an internal dashboard
+
+## 📫 Contact
+
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
+[![Resume](https://img.shields.io/badge/Resume-333333?style=for-the-badge&logo=readdotcv&logoColor=white)](https://example.com/resume.pdf)
